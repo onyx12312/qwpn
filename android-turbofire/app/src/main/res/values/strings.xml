@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TurboFire</string>
+    <string name="accessibility_service_label">TurboFire Controller</string>
+    <string name="accessibility_service_description">يلتقط أزرار الكنترولر ويفعّل تيربو X بسرعة 60 ضغطة في الثانية عند الضغط على التاتش باد أو السهم اليسار</string>
+    <string name="notification_channel_name">TurboFire Service</string>
+    <string name="notification_channel_desc">إشعار تشغيل تيربو فاير في الخلفية</string>
+    <string name="notification_title">TurboFire شغال ✅</string>
+    <string name="notification_text_idle">متصل — في انتظار ضغطة التاتش باد أو السهم اليسار</string>
+    <string name="notification_text_active">🔥 تيربو X شغال — 60 ضغطة/ثانية</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="btn_open_accessibility">فعّل خدمة الإمكانية</string>
+    <string name="status_enabled">الخدمة شغالة ✅</string>
+    <string name="status_disabled">الخدمة موقوفة ❌</string>
+    <string name="instructions_title">كيفية الاستخدام</string>
+    <string name="instructions_body">١. شبك الكنترولر عبر البلوتوث\n٢. اضغط \"فعّل خدمة الإمكانية\" وفعّلها من الإعدادات\n٣. ارجع للتطبيق — الخدمة ستشتغل بالخلفية\n٤. اضغط التاتش باد أو السهم اليسار على الكنترولر لتفعيل تيربو X\n٥. لإيقاف التيربو: ارفع إصبعك عن الزر\n٦. لإيقاف الخدمة كلياً: اضغط \"إيقاف\" في الإشعار</string>
+</resources>
